@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Пицца Лисицца</title>
+<title>Концепт редизайна — Пицца Лисицца</title>
+<meta name="description" content="Концепт редизайна сайта доставки пиццы от Максимилиана.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Концепт редизайна — Пицца Лисицца">
+<meta property="og:title" content="Концепт редизайна — Пицца Лисицца">
+<meta property="og:description" content="Концепт редизайна сайта доставки пиццы от Максимилиана.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=Inter:wght@400;500;600&family=Rubik:ital,wght@0,500;0,700;0,900;1,900&display=swap">
 <style>
@@ -1500,6 +1507,34 @@ html.v2 .mnu__panel{border:var(--ow) solid var(--ol);border-left:0}
   .grid .card .price{flex-direction:row!important;flex-wrap:wrap;align-items:baseline}
   .grid .card .price s{order:-1;flex-basis:100%;line-height:1.1;margin-bottom:1px}
 }
+
+/* футер концепта и нижний таб */
+html:has(.layer:not([hidden])) .vsw{display:none}
+.ft--concept{text-align:center;padding:28px 16px calc(144px + env(safe-area-inset-bottom,0px))}
+.ft--concept p{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 6px;font-size:15px;line-height:1.6}
+.ft--concept p+p{gap:0 20px;margin-top:6px}
+.ft--concept a{display:inline-block;padding:6px 0;text-decoration:underline!important;text-underline-offset:3px}
+.ft--concept p:first-child a{padding:0}
+.tabbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:65;display:flex;gap:4px;padding:5px;width:min(360px,calc(100% - 24px));box-sizing:border-box;background:#fff;border:2px solid #1F1B17;border-radius:999px;box-shadow:0 8px 22px rgba(31,27,23,.28)}
+.tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vsw{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+.toast{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+@media (max-width:760px){.vsw{left:auto;right:12px}.vsw button{padding:8px 10px;font-size:12px}}
+
+/* контакты и варианты внутри таба */
+.tabbar{display:block;width:min(400px,calc(100% - 16px));bottom:calc(8px + env(safe-area-inset-bottom,0px));border-radius:24px;padding:8px 6px 5px}
+.tabbar__info{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 6px 6px;margin-bottom:5px;border-bottom:1px solid #E6DFDA}
+.tabbar__who{display:flex;flex-direction:column;align-items:flex-start;min-width:0;color:#1F1B17;font:500 11.5px/1.3 var(--font-body,system-ui)}
+.tabbar__who a{color:inherit;text-decoration:underline!important;text-underline-offset:2px;padding:2px 0}
+.tabbar__who span a{padding:0}
+.tabbar__nav{display:flex;gap:4px}
+.tabbar__nav>*{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:46px;border:0;border-radius:999px;background:transparent;color:#1F1B17;font:600 12px/1.1 var(--font-display,system-ui);text-decoration:none;cursor:pointer}
+.tabbar__nav>[aria-current="page"]{background:#D23A15;color:#fff}
+.tabbar__nav b{position:absolute;top:1px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:#D23A15;color:#fff;font:700 11px/18px var(--font-display,system-ui);text-align:center}
+.tabbar .vsw{position:static;flex:none;flex-direction:column;gap:2px;padding:2px;border:1.5px solid #1F1B17;border-radius:18px;box-shadow:none}
+.tabbar .vsw button{padding:7px 12px;font-size:12px;white-space:nowrap}
+.ft--concept{padding-bottom:calc(172px + env(safe-area-inset-bottom,0px))}
+.toast{bottom:calc(162px + env(safe-area-inset-bottom,0px))}
 </style>
 
 
@@ -1613,16 +1648,26 @@ html.v2 .mnu__panel{border:var(--ow) solid var(--ol);border-left:0}
 <section class="sp pad" id="sitePage" hidden aria-label="Страница"><div id="spRoot"></div></section>
 <section class="ap pad" id="accPage" hidden aria-label="Личный кабинет"><div id="accRoot"></div></section>
 
-<footer class="ft">
-  <div class="ft__cols pad">
-    <div class="ft__brand"><div class="ft__logo"><svg class="logo-svg" viewBox="0 215.5 314.5 127" role="img" aria-label="Пицца Лисицца"><use href="#logo"/></svg></div><p>Доставка пиццы в Минске. 45 минут или пицца бесплатно.</p></div>
-    <div><h4>Меню</h4><ul><li><a href="#promo">Акции</a></li><li><a href="#pizza">Пицца</a></li><li><a href="#burgers">Бургеры</a></li><li><a href="#snacks">Закуски</a></li><li><a href="#sauces">Соусы</a></li><li><a href="#desserts">Десерты</a></li><li><a href="#drinks">Напитки</a></li></ul></div>
-    <div><h4>Информация</h4><ul><li><a href="#zone">Зона доставки</a></li><li><a href="#info">Информация</a></li><li><a href="#jobs">Вакансии</a></li><li><a href="#contacts">Контакты</a></li></ul></div>
-    <div><h4>Заказ по телефону</h4><ul><li><a href="tel:+375447556655">+375 44 755-66-55</a></li><li><a href="tel:+375297556655">+375 29 755-66-55</a></li><li><a href="tel:+375257556655">+375 25 755-66-55</a></li></ul></div>
-  </div>
-  <div class="ft__pay pad" aria-label="Способы оплаты"><span>Оплата:</span><b>Наличные</b><b>Visa</b><b>Mastercard</b><b>Белкарт</b><b>Apple Pay</b><b>Google Pay</b><b>Samsung Pay</b></div>
-  <div class="ft__bot pad"><span>© 2026 Пицца Лисицца</span><span>Макет для согласования дизайна</span></div>
+<footer class="ft ft--concept">
+  <p>Концепт редизайна от <a href="https://t.me/maximilian_designer" target="_blank" rel="noopener">Максимилиана</a></p>
+  <p><a href="https://t.me/maximilian_designer" target="_blank" rel="noopener">Telegram: @maximilian_designer</a><a href="tel:+375296922411">+375 29 692-24-11</a></p>
 </footer>
+
+<div class="tabbar">
+  <div class="tabbar__info">
+    <div class="tabbar__who">
+      <span>Концепт редизайна от <a href="https://t.me/maximilian_designer" target="_blank" rel="noopener">Максимилиана</a></span>
+      <a href="https://t.me/maximilian_designer" target="_blank" rel="noopener">Telegram: @maximilian_designer</a>
+      <a href="tel:+375296922411">+375 29 692-24-11</a>
+    </div>
+    <div id="vswSlot"></div>
+  </div>
+<nav class="tabbar__nav" aria-label="Быстрая навигация">
+  <a href="#top" id="tabHome" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Главная</span></a>
+  <button type="button" data-cart aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2zM9 8V7a3 3 0 0 1 6 0v1"/></svg><span>Корзина</span><b class="js-cnt">0</b></button>
+  <button type="button" id="tabAcc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Кабинет</span></button>
+</nav>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
@@ -2349,13 +2394,21 @@ html.v2 .mnu__panel{border:var(--ow) solid var(--ol);border-left:0}
     var root=document.documentElement,box=document.createElement('div');
     box.className='vsw';box.setAttribute('role','group');box.setAttribute('aria-label','Вариант оформления');
     box.innerHTML='<button type="button" data-v="1">Вариант 1</button><button type="button" data-v="2">Вариант 2</button>';
-    document.body.appendChild(box);
+    document.getElementById('vswSlot').appendChild(box);
     function set(v){root.classList.toggle('v2',v===2);box.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.v===v))});try{localStorage.setItem('pzzv',String(v))}catch(e){}}
     box.addEventListener('click',function(e){var b=e.target.closest('button');if(b)set(+b.dataset.v)});
     var v=1;try{v=+localStorage.getItem('pzzv')||1}catch(e){}
     set(v);
   })();
   accRoute();route();
+  /* нижний таб */
+  (function(){
+    var home=$('#tabHome'),acc=$('#tabAcc');
+    function mark(){var on=!$('#accPage').hidden;acc.setAttribute('aria-current',on?'page':'false');home.setAttribute('aria-current',on||!$('#sitePage').hidden?'false':'page')}
+    acc.addEventListener('click',function(e){e.stopPropagation();$('#acctBtn').click()});
+    home.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(location.hash!=='#top')location.hash='top';window.scrollTo(0,0)});
+    window.addEventListener('hashchange',mark);mark();
+  })();
 })();
 </script>
 
