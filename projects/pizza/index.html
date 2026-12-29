@@ -1535,6 +1535,19 @@ html:has(.layer:not([hidden])) .vsw{display:none}
 .tabbar .vsw button{padding:7px 12px;font-size:12px;white-space:nowrap}
 .ft--concept{padding-bottom:calc(172px + env(safe-area-inset-bottom,0px))}
 .toast{bottom:calc(162px + env(safe-area-inset-bottom,0px))}
+
+/* широкий экран: всё на одной оси */
+@media (min-width:760px){
+  .tabbar{display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100% - 24px);padding:6px 16px 6px 8px;border-radius:999px}
+  .tabbar__info{display:contents}
+  #vswSlot{order:1}
+  .tabbar__nav{order:2;padding:0 10px;border-left:1px solid #E6DFDA;border-right:1px solid #E6DFDA}
+  .tabbar__nav>*{flex:none;width:76px}
+  .tabbar__who{order:3}
+  .tabbar .vsw{flex-direction:row;border-radius:999px}
+  .ft--concept{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+  .toast{bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+}
 </style>
 
 
